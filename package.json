@@ -23,11 +23,11 @@
     "package:cli": "node scripts/package-cli.mjs"
   },
   "devDependencies": {
-    "@axe-core/playwright": "4.14.0",
-    "@biomejs/biome": "2.6.8",
-    "@playwright/test": "1.58.2",
+    "@axe-core/playwright": "4.14.1",
+    "@biomejs/biome": "2.6.11",
+    "@playwright/test": "1.66.1",
     "esbuild": "0.28.2",
-    "typescript": "7.0.2"
+    "typescript": "7.1.2"
   },
   "pnpm": {
     "overrides": {
